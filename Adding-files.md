@@ -12,16 +12,16 @@ this will create a `image.png.hash` file in the `path/to/your/repo/` folder.
 
 Add a folder:
 ```shell
-bev add path/to/some/folder path/to/your/repo/
+bev add path/to/some/annotations path/to/your/repo/
 ```
-similarly this will create a `folder.hash` file.
+similarly this will create a `annotations.hash` file.
 
 # Add to `git` (or other VCS)
 
 Now you can commit the `*.hash` files like any other file:
 
 ```shell
-git add your/repo/folder.hash your/repo/image.png.hash
+git add your/repo/annotations.hash your/repo/image.png.hash
 git commit -m "added files to bev"
 ```
 
